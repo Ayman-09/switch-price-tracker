@@ -1,0 +1,66 @@
+# Top-rated Nintendo Switch and Switch 2 games to track (physical copies only).
+# Source: OpenCritic "Best Nintendo Switch / Switch 2 games" lists, checked Dec 2026,
+# keeping only games that have a boxed retail release.
+#
+# Fields:
+#   name:      display name
+#   platform:  switch | switch2   (switch2 = needs "Switch 2" on the box)
+#   score:     OpenCritic score at the time it was added
+#   keywords:  optional, words that must appear in a store's product title
+#              (defaults to the words of `name`)
+#   query:     optional, search text sent to the stores (defaults to name + platform)
+#
+# Add or remove games freely. Check https://opencritic.com/browse/switch and
+# https://opencritic.com/browse/switch%202 for new top-rated games.
+
+games:
+  # ---- Switch 2 ----
+  - {name: "Donkey Kong Bananza", platform: switch2, score: 91}
+  - {name: "Mario Kart World", platform: switch2, score: 86}
+  - {name: "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition", platform: switch2, score: 94, keywords: [zelda, tears, kingdom]}
+  - {name: "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition", platform: switch2, score: 94, keywords: [zelda, breath, wild]}
+  - {name: "Hades II", platform: switch2, score: 94, keywords: [hades, ii]}
+  - {name: "Metroid Prime 4: Beyond", platform: switch2, score: 85, keywords: [metroid, prime, "4"]}
+  - {name: "Pokemon Pokopia", platform: switch2, score: 89, keywords: [pokopia]}
+  - {name: "Final Fantasy VII Rebirth", platform: switch2, score: 91, keywords: [final, fantasy, rebirth]}
+  - {name: "Hollow Knight: Silksong", platform: switch2, score: 91, keywords: [silksong]}
+  - {name: "Kirby Air Riders", platform: switch2, score: 80, keywords: [kirby, air, riders]}
+  - {name: "Super Mario Galaxy + Super Mario Galaxy 2", platform: switch, score: 90, keywords: [mario, galaxy]}
+  - {name: "Pokemon Legends: Z-A", platform: switch2, score: 80, keywords: [legends, z-a]}
+
+  # ---- Switch ----
+  - {name: "Super Mario Odyssey", platform: switch, score: 97}
+  - {name: "The Legend of Zelda: Breath of the Wild", platform: switch, score: 96, keywords: [zelda, breath, wild]}
+  - {name: "The Legend of Zelda: Tears of the Kingdom", platform: switch, score: 95, keywords: [zelda, tears, kingdom]}
+  - {name: "Persona 5 Royal", platform: switch, score: 94, keywords: [persona, "5", royal]}
+  - {name: "Metroid Prime Remastered", platform: switch, score: 94, keywords: [metroid, prime, remastered]}
+  - {name: "Hades", platform: switch, score: 94, keywords: [hades]}
+  - {name: "Divinity: Original Sin 2", platform: switch, score: 93, keywords: [divinity, original, sin]}
+  - {name: "The Witcher 3: Wild Hunt Complete Edition", platform: switch, score: 93, keywords: [witcher, "3"]}
+  - {name: "Super Smash Bros. Ultimate", platform: switch, score: 92, keywords: [smash, ultimate]}
+  - {name: "Portal: Companion Collection", platform: switch, score: 92, keywords: [portal, companion]}
+  - {name: "Super Mario Bros. Wonder", platform: switch, score: 91, keywords: [mario, wonder]}
+  - {name: "Hollow Knight", platform: switch, score: 90, keywords: [hollow, knight], exclude: [silksong]}
+  - {name: "Celeste", platform: switch, score: 92}
+  - {name: "Animal Crossing: New Horizons", platform: switch, score: 90, keywords: [animal, crossing]}
+  - {name: "Stardew Valley", platform: switch, score: 90, keywords: [stardew]}
+  - {name: "Mario Kart 8 Deluxe", platform: switch, score: 92, keywords: [mario, kart, "8"]}
+  - {name: "Xenoblade Chronicles 3", platform: switch, score: 89, keywords: [xenoblade, "3"]}
+  - {name: "Metroid Dread", platform: switch, score: 88, keywords: [metroid, dread]}
+  - {name: "Fire Emblem: Three Houses", platform: switch, score: 89, keywords: [fire, emblem, three, houses]}
+  - {name: "Astral Chain", platform: switch, score: 87, keywords: [astral, chain]}
+  - {name: "Bayonetta 2", platform: switch, score: 92, keywords: [bayonetta, "2"]}
+  - {name: "Super Mario 3D World + Bowser's Fury", platform: switch, score: 89, keywords: [mario, 3d, world]}
+  - {name: "Kirby and the Forgotten Land", platform: switch, score: 85, keywords: [kirby, forgotten]}
+  - {name: "Splatoon 3", platform: switch, score: 85, keywords: [splatoon, "3"]}
+  - {name: "Triangle Strategy", platform: switch, score: 86, keywords: [triangle, strategy]}
+  - {name: "Octopath Traveler II", platform: switch, score: 85, keywords: [octopath, ii]}
+  - {name: "Dragon Quest XI S", platform: switch, score: 91, keywords: [dragon, quest, xi]}
+  - {name: "Monster Hunter Rise", platform: switch, score: 88, keywords: [monster, hunter, rise]}
+  - {name: "Trails in the Sky 1st Chapter", platform: switch, score: 90, keywords: [trails, sky, 1st]}
+  - {name: "Metaphor: ReFantazio", platform: switch2, score: 92, keywords: [metaphor, refantazio]}
+  - {name: "Dave the Diver", platform: switch, score: 90, keywords: [dave, diver]}
+  - {name: "Luigi's Mansion 3", platform: switch, score: 86, keywords: [luigi, mansion, "3"]}
+  - {name: "The Legend of Zelda: Link's Awakening", platform: switch, score: 87, keywords: [zelda, link, awakening]}
+  - {name: "Pikmin 4", platform: switch, score: 87, keywords: [pikmin, "4"]}
+  - {name: "Paper Mario: The Thousand-Year Door", platform: switch, score: 88, keywords: [paper, mario, thousand]}
