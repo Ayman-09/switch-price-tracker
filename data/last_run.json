@@ -1,0 +1,41 @@
+{
+ "time": "2026-12-16T23:12:07Z",
+ "stores": {
+  "Amazon.sa": {
+   "searched": 44,
+   "found": 37,
+   "errors": [
+    "Hades II: RuntimeError: Amazon returned no results page",
+    "Divinity: Original Sin 2: RuntimeError: Amazon returned no results page",
+    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
+   ]
+  },
+  "Amazon.ae": {
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
+    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend",
+    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Hades+II+Nintendo+Switch+2&i=videogames&language=en_AE"
+   ]
+  },
+  "Amazon.com (US, shipping extra)": {
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
+    "Mario Kart World: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Hades II: RuntimeError: Amazon returned no results page"
+   ]
+  },
+  "ZGames": {
+   "searched": 47,
+   "found": 20,
+   "errors": []
+  }
+ }
+}
