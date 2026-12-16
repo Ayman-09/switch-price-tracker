@@ -21,14 +21,16 @@ class Amazon(Store):
     def search(self, game):
         lang = "&language=en_AE" if self.domain.endswith((".sa", ".ae")) else ""
         url = f"https://{self.domain}/s?k={self.q(game)}&i=videogames{lang}"
-        # Amazon sometimes serves an empty or bot-check page; try up to 3 times.
-        for attempt in range(3):
+        # Amazon sometimes serves an empty or bot-check page; try twice.
+        for attempt in range(2):
             soup = BeautifulSoup(self.get(url).text, "lxml")
             if soup.select("div[data-component-type='s-search-result']"):
                 break
-            if soup.select_one("form[action*='validateCaptcha']") and attempt == 2:
-                raise RuntimeError("Amazon showed a captcha")
-            time.sleep(10 * (attempt + 1))
+            if attempt == 0:
+                time.sleep(8)
+        else:
+            captcha = soup.select_one("form[action*='validateCaptcha']")
+            raise RuntimeError("Amazon showed a captcha" if captcha else "Amazon returned no results page")
         rate = self.RATES[self.currency]
         offers = []
         for card in soup.select("div[data-component-type='s-search-result']"):

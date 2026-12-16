@@ -20,6 +20,11 @@ def price_on_or_before(game_state: dict, day: str):
     return best
 
 
+def is_intl(store: str) -> bool:
+    """Stores whose price excludes shipping to Saudi Arabia."""
+    return "shipping extra" in store
+
+
 def build():
     games = state.load_games()
     data = state.load()
@@ -27,14 +32,21 @@ def build():
     rows = []
     for g in games:
         gs = data.get(g["name"], {})
-        store, e = state.best_current(gs, max_age_hours=7 * 24)
-        if not e:
+        local = {k: v for k, v in gs.items() if not is_intl(k)}
+        intl = {k: v for k, v in gs.items() if is_intl(k)}
+        store, e = state.best_current(local, max_age_hours=7 * 24)
+        istore, ie = state.best_current(intl, max_age_hours=7 * 24)
+        if not e and not ie:
             rows.append(dict(game=g, store=None))
             continue
+        if not e:  # only found abroad
+            store, e, istore, ie = istore, ie, None, None
+        gs = local if not is_intl(store) else intl
         before = price_on_or_before(gs, week_ago)
         low = state.lowest_ever(gs)
         change = (e["price"] - before) if before else None
-        rows.append(dict(game=g, store=store, e=e, before=before, low=low, change=change))
+        rows.append(dict(game=g, store=store, e=e, before=before, low=low, change=change,
+                         istore=istore, ie=ie))
 
     priced = [r for r in rows if r["store"]]
     drops = sorted([r for r in priced if r["change"] and r["change"] < 0], key=lambda r: r["change"])
@@ -69,7 +81,8 @@ def render(priced, drops, missing):
 
     h.append("<h3>All tracked games</h3><table cellpadding='6' style='border-collapse:collapse;font-family:sans-serif;font-size:14px'>"
              "<tr style='background:#e60012;color:#fff'><th align='left'>Game</th><th>Score</th>"
-             "<th>Best price</th><th>Store</th><th>Lowest ever</th><th>7-day change</th></tr>")
+             "<th>Best price</th><th>Store</th><th>Lowest ever</th><th>7-day change</th>"
+             "<th>Amazon.com<br><small>+ shipping</small></th></tr>")
     text += ["", "All tracked games:"]
     for i, r in enumerate(sorted(priced, key=lambda r: -r["game"].get("score", 0))):
         g, e = r["game"], r["e"]
@@ -82,8 +95,11 @@ def render(priced, drops, missing):
                  f"<td align='right'><b>{money(e['price'])}</b></td>"
                  f"<td><a href='{html.escape(e['url'])}'>{html.escape(r['store'])}</a></td>"
                  f"<td align='right'>{money(r['low'])}</td>"
-                 f"<td align='right' style='color:{color}'>{ch_txt}</td></tr>")
-        text.append(f"- {g['name']} ({plat(g)}): {money(e['price'])} at {r['store']} (lowest {money(r['low'])}) {ch_txt}")
+                 f"<td align='right' style='color:{color}'>{ch_txt}</td>"
+                 + (f"<td align='right'><a href='{html.escape(r['ie']['url'])}'>{money(r['ie']['price'])}</a></td>"
+                    if r.get("ie") else "<td></td>") + "</tr>")
+        abroad = f" | Amazon.com {money(r['ie']['price'])} + shipping" if r.get("ie") else ""
+        text.append(f"- {g['name']} ({plat(g)}): {money(e['price'])} at {r['store']} (lowest {money(r['low'])}) {ch_txt}{abroad}")
     h.append("</table>")
 
     if missing:

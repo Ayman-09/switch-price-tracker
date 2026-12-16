@@ -9,13 +9,15 @@ NOT_PHYSICAL = [
     "amiibo", "guide", "strategy guide", "artbook", "art book", "soundtrack", "vinyl",
     "case", "skin", "sticker", "controller", "joy-con", "joycon", "console", "bundle",
     "headset", "charger", "keychain", "figure", "plush", "poster", "t-shirt", "mug",
-    "ps4", "ps5", "playstation", "xbox", "pc ", "steam",
+    "ps4", "ps5", "playstation", "xbox", "pc ", "steam", "card set", "cards", "trading card",
+    "renewed", "refurbished", "pre-owned", "preowned", "used",
 ]
 
 STOP_WORDS = {"the", "of", "a", "and", "for", "nintendo", "switch", "edition", "+", "-", ":"}
 
 
 def normalize(text: str) -> str:
+    text = re.sub(r"[\u2122\u00ae\u00a9]", "", text)  # drop ™ ® © before NFKD turns ™ into "TM"
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
     text = text.lower().replace("&", " and ")
     text = re.sub(r"[^a-z0-9\-+ ]+", " ", text)

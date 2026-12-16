@@ -34,7 +34,7 @@ games:
   - {name: "The Legend of Zelda: Tears of the Kingdom", platform: switch, score: 95, keywords: [zelda, tears, kingdom]}
   - {name: "Persona 5 Royal", platform: switch, score: 94, keywords: [persona, "5", royal]}
   - {name: "Metroid Prime Remastered", platform: switch, score: 94, keywords: [metroid, prime, remastered]}
-  - {name: "Hades", platform: switch, score: 94, keywords: [hades]}
+  - {name: "Hades", platform: switch, score: 94, keywords: [hades], exclude: [" ii", "hades 2"]}
   - {name: "Divinity: Original Sin 2", platform: switch, score: 93, keywords: [divinity, original, sin]}
   - {name: "The Witcher 3: Wild Hunt Complete Edition", platform: switch, score: 93, keywords: [witcher, "3"]}
   - {name: "Super Smash Bros. Ultimate", platform: switch, score: 92, keywords: [smash, ultimate]}
