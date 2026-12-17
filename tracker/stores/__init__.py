@@ -1,4 +1,5 @@
 from .amazon import Amazon
+from .aliexpress import AliExpress
 from .zgames import ZGames
 
 
@@ -11,4 +12,5 @@ def all_stores():
         Amazon("www.amazon.ae", "AED", "Amazon.ae"),
         Amazon("www.amazon.com", "USD", "Amazon.com (US, shipping extra)"),
         ZGames(),
+        AliExpress(),
     ]

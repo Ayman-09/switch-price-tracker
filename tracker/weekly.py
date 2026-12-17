@@ -22,7 +22,7 @@ def price_on_or_before(game_state: dict, day: str):
 
 def is_intl(store: str) -> bool:
     """Stores whose price excludes shipping to Saudi Arabia."""
-    return "shipping extra" in store
+    return "shipping extra" in store or "AliExpress" in store
 
 
 def build():
@@ -103,7 +103,7 @@ def render(priced, drops, missing):
     h.append("<h3>All tracked games</h3><table cellpadding='6' style='border-collapse:collapse;font-family:sans-serif;font-size:14px'>"
              "<tr style='background:#e60012;color:#fff'><th align='left'>Game</th><th>Score</th>"
              "<th>Best price</th><th>Store</th><th>Lowest ever</th><th>7-day change</th>"
-             "<th>Amazon.com<br><small>+ shipping</small></th></tr>")
+             "<th>Abroad<br><small>Amazon.com / AliExpress</small></th></tr>")
     text += ["", "All tracked games:"]
     for i, r in enumerate(sorted(priced, key=lambda r: -r["game"].get("score", 0))):
         g, e = r["game"], r["e"]
@@ -119,7 +119,7 @@ def render(priced, drops, missing):
                  f"<td align='right' style='color:{color}'>{ch_txt}</td>"
                  + (f"<td align='right'><a href='{html.escape(r['ie']['url'])}'>{money(r['ie']['price'])}</a></td>"
                     if r.get("ie") else "<td></td>") + "</tr>")
-        abroad = f" | Amazon.com {money(r['ie']['price'])} + shipping" if r.get("ie") else ""
+        abroad = f" | {r['istore']} {money(r['ie']['price'])}" if r.get("ie") else ""
         text.append(f"- {g['name']} ({plat(g)}): {money(e['price'])} at {r['store']} (lowest {money(r['low'])}) {ch_txt}{abroad}")
     h.append("</table>")
 

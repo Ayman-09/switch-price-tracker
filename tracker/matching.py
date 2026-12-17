@@ -10,7 +10,7 @@ NOT_PHYSICAL = [
     "case", "skin", "sticker", "controller", "joy-con", "joycon", "console", "bundle",
     "headset", "charger", "keychain", "figure", "plush", "poster", "t-shirt", "mug",
     "ps4", "ps5", "playstation", "xbox", "pc ", "steam", "card set", "cards", "trading card",
-    "renewed", "refurbished", "pre-owned", "preowned", "used",
+    "renewed", "refurbished", "pre-owned", "preowned", "used", "nfc", "series", "figure",
 ]
 
 STOP_WORDS = {"the", "of", "a", "and", "for", "nintendo", "switch", "edition", "+", "-", ":"}

@@ -18,6 +18,7 @@ to Saudi Arabia. Runs free on GitHub Actions.
 | Amazon.ae | AED converted to SAR; check delivery to KSA on the product page |
 | Amazon.com | USD converted to SAR (3.75); shipping and import fees are extra |
 | ZGames (zgames.sa) | Prices in SAR |
+| AliExpress | SAR price for delivery to KSA. Shows the cheapest variant of a listing, and some sellers sell copies, so check the listing and seller before buying |
 
 Noon, Extra, Jarir, Geekay, Ubuy, Desertcart, Play-Asia and Newegg were tested but block automated
 price checks, so they are not included.

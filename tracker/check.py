@@ -16,6 +16,7 @@ from .matching import matches
 from .stores import all_stores
 
 DROP_PCT = float(os.environ.get("ALERT_DROP_PCT") or "10")
+MIN_PRICE = 40
 PRIORITY_DROP_PCT = float(os.environ.get("PRIORITY_DROP_PCT") or "1")
 
 
@@ -47,7 +48,8 @@ def run(dry_run=False, only_store=None, only_game=None, priority_only=False):
                     errors.append("stopped after 5 failures in a row")
                     break
                 continue
-            good = [o for o in offers if o.in_stock and matches(game, o.title)]
+            # a boxed Switch game never costs under MIN_PRICE SAR; cheaper hits are cards/stickers
+            good = [o for o in offers if o.in_stock and o.price_sar >= MIN_PRICE and matches(game, o.title)]
             if only_store or only_game:
                 for o in offers:
                     print(("  MATCH " if o in good else "  skip  ") + f"{o.price_sar:>8} {o.title[:90]}")
