@@ -48,6 +48,8 @@ def email(subject: str, html: str, text: str) -> None:
     print(f"[email] host={host} port={port} user_has_at={'@' in user} user_len={len(user)} "
           f"user_ascii={user.isascii()} pw_len={len(password)} pw_ascii={password.isascii()} "
           f"to_count={len(to.split(','))}")
+    if "@" not in user:
+        raise ValueError("SMTP_USER must be the full Gmail address, like name@gmail.com")
     recipients = [a.strip() for a in to.split(",") if a.strip()]
     try:
         _send(host, port, user, password, recipients, msg)
