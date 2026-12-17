@@ -8,8 +8,8 @@ import requests
 
 
 def telegram(text: str) -> None:
-    token = os.environ.get("TELEGRAM_BOT_TOKEN")
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat_id = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     if not (token and chat_id):
         print("[telegram skipped: no TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID]\n" + text)
         return
@@ -32,11 +32,11 @@ def telegram(text: str) -> None:
 
 
 def email(subject: str, html: str, text: str) -> None:
-    host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", "465"))
-    user = os.environ.get("SMTP_USER")
-    password = os.environ.get("SMTP_PASSWORD")
-    to = os.environ.get("EMAIL_TO") or user
+    host = (os.environ.get("SMTP_HOST") or "smtp.gmail.com").strip()
+    port = int((os.environ.get("SMTP_PORT") or "465").strip())
+    user = (os.environ.get("SMTP_USER") or "").strip()
+    password = (os.environ.get("SMTP_PASSWORD") or "").replace(" ", "").strip()
+    to = (os.environ.get("EMAIL_TO") or "").strip() or user
     if not (user and password):
         print(f"[email skipped: no SMTP_USER / SMTP_PASSWORD]\n{subject}\n{text}")
         return
