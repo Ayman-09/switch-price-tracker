@@ -65,6 +65,27 @@ def render(priced, drops, missing):
     h = ["<h2>Weekly Switch physical game prices</h2>",
          "<p>Cheapest boxed copy found this week, prices in SAR.</p>"]
 
+    data = state.load()
+    prio = [g for g in state.load_games() if g.get("priority")]
+    if prio:
+        text.append("Your priority games:")
+        h.append("<h3>⭐ Your priority games</h3><ul>")
+        for g in prio:
+            gs = data.get(g["name"], {})
+            offers = sorted((e["price"], s, e["url"]) for s, e in gs.items() if "price" in e)
+            low = state.lowest_ever(gs)
+            if not offers:
+                text.append(f"- {g['name']} ({plat(g)}): not found in any store yet")
+                h.append(f"<li><b>{html.escape(g['name'])}</b> ({plat(g)}): not found in any store yet</li>")
+                continue
+            parts = ", ".join(f"{s} {money(p)}" for p, s, _ in offers)
+            text.append(f"- {g['name']} ({plat(g)}): {parts} (lowest ever {money(low)})")
+            links = ", ".join(f"<a href='{html.escape(u)}'>{html.escape(s)}</a> <b>{money(p)}</b>" for p, s, u in offers)
+            h.append(f"<li><b>{html.escape(g['name'])}</b> ({plat(g)}): {links} "
+                     f"<small>(lowest ever {money(low)})</small></li>")
+        h.append("</ul>")
+        text.append("")
+
     if drops:
         text.append("Biggest drops this week:")
         h.append("<h3>📉 Biggest drops this week</h3><ul>")

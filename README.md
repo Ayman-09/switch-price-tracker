@@ -3,6 +3,7 @@
 Tracks prices of top-rated **physical** Nintendo Switch and Switch 2 games at stores that deliver
 to Saudi Arabia. Runs free on GitHub Actions.
 
+- **Every 2 hours:** checks your priority games (`priority: true` in games.yaml) and alerts on any price drop.
 - **Every 6 hours:** checks every game at every store and sends a **Telegram** message when a price
   drops by 10% or more, or hits a new lowest price.
 - **Every Friday, 8 PM Riyadh time:** sends a **weekly email** with the cheapest price per game,

@@ -15,15 +15,18 @@ from . import notify, state
 from .matching import matches
 from .stores import all_stores
 
-DROP_PCT = float(os.environ.get("ALERT_DROP_PCT", "10"))
+DROP_PCT = float(os.environ.get("ALERT_DROP_PCT") or "10")
+PRIORITY_DROP_PCT = float(os.environ.get("PRIORITY_DROP_PCT") or "1")
 
 
 def fmt(p: float) -> str:
     return f"{p:,.0f} SAR" if p == int(p) else f"{p:,.2f} SAR"
 
 
-def run(dry_run=False, only_store=None, only_game=None):
+def run(dry_run=False, only_store=None, only_game=None, priority_only=False):
     games = [g for g in state.load_games() if not only_game or only_game.lower() in g["name"].lower()]
+    if priority_only:
+        games = [g for g in games if g.get("priority")]
     stores = [s for s in all_stores() if not only_store or only_store.lower() in s.name.lower()]
     data = state.load()
     alerts, health = [], {}
@@ -69,11 +72,13 @@ def run(dry_run=False, only_store=None, only_game=None):
             reason = None
             if low is not None and best.price_sar < low:
                 reason = f"new lowest price (was {fmt(low)})"
-            elif prev and best.price_sar <= prev * (1 - DROP_PCT / 100):
+            elif prev and best.price_sar <= prev * (1 - (PRIORITY_DROP_PCT if game.get("priority") else DROP_PCT) / 100):
                 reason = f"down {100 * (prev - best.price_sar) / prev:.0f}% from {fmt(prev)}"
+            elif game.get("priority") and prev is None:
+                reason = "now found at this store"
             if reason:
                 alerts.append(
-                    f"🎮 <b>{html.escape(game['name'])}</b>"
+                    f"{'⭐' if game.get('priority') else '🎮'} <b>{html.escape(game['name'])}</b>"
                     f"{' (Switch 2)' if game.get('platform') == 'switch2' else ''}\n"
                     f"💰 {fmt(best.price_sar)} at {html.escape(store.name)}: {reason}\n"
                     f"<a href=\"{html.escape(best.url)}\">Open in store</a>"
@@ -82,7 +87,7 @@ def run(dry_run=False, only_store=None, only_game=None):
     if alerts:
         text = "📉 <b>Switch price drops</b>\n\n" + "\n\n".join(alerts)
         print(text) if dry_run else notify.telegram(text)
-    if not dry_run and not (only_store or only_game):
+    if not dry_run and not (only_store or only_game):  # priority-only runs still save
         state.save(data)
         (state.ROOT / "data" / "last_run.json").write_text(
             json.dumps({"time": state.now_iso(), "stores": health}, indent=1))
@@ -94,9 +99,10 @@ if __name__ == "__main__":
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--store")
     ap.add_argument("--game")
+    ap.add_argument("--priority-only", action="store_true")
     a = ap.parse_args()
     try:
-        run(a.dry_run, a.store, a.game)
+        run(a.dry_run, a.store, a.game, a.priority_only)
     except Exception:
         traceback.print_exc()
         raise

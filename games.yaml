@@ -9,6 +9,8 @@
 #   keywords:  optional, words that must appear in a store's product title
 #              (defaults to the words of `name`)
 #   query:     optional, search text sent to the stores (defaults to name + platform)
+#   priority:  true = a game you want now: Telegram alert on ANY price drop (not just 10%),
+#              and it is listed first in the weekly email with every store's price
 #
 # Add or remove games freely. Check https://opencritic.com/browse/switch and
 # https://opencritic.com/browse/switch%202 for new top-rated games.
@@ -45,9 +47,10 @@ games:
   - {name: "Animal Crossing: New Horizons", platform: switch, score: 90, keywords: [animal, crossing]}
   - {name: "Stardew Valley", platform: switch, score: 90, keywords: [stardew]}
   - {name: "Mario Kart 8 Deluxe", platform: switch, score: 92, keywords: [mario, kart, "8"]}
-  - {name: "Xenoblade Chronicles 3", platform: switch, score: 89, keywords: [xenoblade, "3"]}
+  - {name: "Xenoblade Chronicles 3", platform: switch, score: 89, keywords: [xenoblade, "3"], priority: true}
+  - {name: "Xenoblade Chronicles 3 Nintendo Switch 2 Edition", platform: switch2, score: 89, keywords: [xenoblade, "3"], priority: true}
   - {name: "Metroid Dread", platform: switch, score: 88, keywords: [metroid, dread]}
-  - {name: "Fire Emblem: Three Houses", platform: switch, score: 89, keywords: [fire, emblem, three, houses]}
+  - {name: "Fire Emblem: Three Houses", platform: switch, score: 89, keywords: [fire, emblem, three, houses], priority: true}
   - {name: "Astral Chain", platform: switch, score: 87, keywords: [astral, chain]}
   - {name: "Bayonetta 2", platform: switch, score: 92, keywords: [bayonetta, "2"]}
   - {name: "Super Mario 3D World + Bowser's Fury", platform: switch, score: 89, keywords: [mario, 3d, world]}
