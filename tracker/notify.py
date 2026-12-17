@@ -44,12 +44,27 @@ def email(subject: str, html: str, text: str) -> None:
     msg["Subject"], msg["From"], msg["To"] = subject, user, to
     msg.attach(MIMEText(text, "plain", "utf-8"))
     msg.attach(MIMEText(html, "html", "utf-8"))
+    # Safe hints for debugging (never prints the values themselves).
+    print(f"[email] host={host} port={port} user_has_at={'@' in user} user_len={len(user)} "
+          f"user_ascii={user.isascii()} pw_len={len(password)} pw_ascii={password.isascii()} "
+          f"to_count={len(to.split(','))}")
+    recipients = [a.strip() for a in to.split(",") if a.strip()]
+    try:
+        _send(host, port, user, password, recipients, msg)
+    except smtplib.SMTPServerDisconnected:
+        if port != 465:
+            raise
+        print("[email] port 465 closed the connection, retrying with STARTTLS on 587")
+        _send(host, 587, user, password, recipients, msg)
+
+
+def _send(host, port, user, password, recipients, msg):
     if port == 465:
         with smtplib.SMTP_SSL(host, port, timeout=60) as s:
             s.login(user, password)
-            s.sendmail(user, [a.strip() for a in to.split(",")], msg.as_string())
+            s.sendmail(user, recipients, msg.as_string())
     else:
         with smtplib.SMTP(host, port, timeout=60) as s:
             s.starttls()
             s.login(user, password)
-            s.sendmail(user, [a.strip() for a in to.split(",")], msg.as_string())
+            s.sendmail(user, recipients, msg.as_string())
