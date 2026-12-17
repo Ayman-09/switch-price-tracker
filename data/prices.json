@@ -94,15 +94,31 @@
   }
  },
  "Fire Emblem: Three Houses": {
+  "Amazon.com (US, shipping extra)": {
+   "history": [
+    [
+     "2026-12-17",
+     236.21
+    ]
+   ],
+   "price": 236.21,
+   "seen": "2026-12-17T03:55:31Z",
+   "title": "Fire Emblem: Three Houses (Nintendo Switch) (European Version) ESRB Rating: Rating Pending | May 3, 2016 | by Nintendo",
+   "url": "https://www.amazon.com/Fire-Emblem-Three-Houses-Nintendo-Switch/dp/B07NSNT5HQ"
+  },
   "Amazon.sa": {
    "history": [
     [
      "2026-12-16",
      356.45
+    ],
+    [
+     "2026-12-17",
+     356.45
     ]
    ],
    "price": 356.45,
-   "seen": "2026-12-16T23:12:07Z",
+   "seen": "2026-12-17T03:55:31Z",
    "title": "Fire Emblem: Three Houses - Nintendo Switch by Nintendo",
    "url": "https://www.amazon.sa/-/en/Fire-Emblem-Houses-Nintendo-Switch/dp/B07DM9SP58"
   }
@@ -746,6 +762,18 @@
   }
  },
  "Xenoblade Chronicles 3": {
+  "Amazon.com (US, shipping extra)": {
+   "history": [
+    [
+     "2026-12-17",
+     247.31
+    ]
+   ],
+   "price": 247.31,
+   "seen": "2026-12-17T03:55:31Z",
+   "title": "Xenoblade Chronicles 3 - Nintendo Switch ESRB Rating: Teen | Jul 29, 2022 | by Nintendo",
+   "url": "https://www.amazon.com/Xenoblade-Chronicles-3-Nintendo-Switch/dp/B09KRH3FD6"
+  },
   "Amazon.sa": {
    "history": [
     [
@@ -757,6 +785,20 @@
    "seen": "2026-12-16T23:12:07Z",
    "title": "Xenoblade Chronicles 3 Switch (SP) by Nintendo",
    "url": "https://www.amazon.sa/-/en/Xenoblade-Chronicles-3-Switch-SP/dp/B09S53HTQZ"
+  }
+ },
+ "Xenoblade Chronicles 3 Nintendo Switch 2 Edition": {
+  "Amazon.com (US, shipping extra)": {
+   "history": [
+    [
+     "2026-12-17",
+     262.46
+    ]
+   ],
+   "price": 262.46,
+   "seen": "2026-12-17T03:55:31Z",
+   "title": "Xenoblade Chronicles™ 3 – Nintendo Switch™ 2 Edition ESRB Rating: Teen | Dec 3, 2026 | by Nintendo",
+   "url": "https://www.amazon.com/Xenoblade-ChroniclesTM-3-Nintendo-SwitchTM-Switch/dp/B0H4NV7M8J"
   }
  }
 }
