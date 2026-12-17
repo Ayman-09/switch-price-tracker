@@ -16,7 +16,7 @@ class AliExpress(Store):
 
     def __init__(self):
         super().__init__()
-        self.delay = 4.0
+        self.delay = 9.0  # AliExpress shows a bot check after a few quick searches
         self.session.cookies.set(
             "aep_usuc_f", "site=glo&c_tp=SAR&region=SA&b_locale=en_US", domain=".aliexpress.com")
 
