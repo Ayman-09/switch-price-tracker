@@ -1,12 +1,10 @@
 {
- "time": "2026-12-17T22:33:33Z",
+ "time": "2026-12-18T01:49:56Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 2,
-   "found": 1,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.ae": {
    "searched": 0,
@@ -18,14 +16,22 @@
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
+   ]
   },
   "ZGames": {
-   "searched": 3,
+   "searched": 0,
    "found": 0,
-   "errors": []
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 502 Server Error: Bad Gateway for url: https://zgames.sa/search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintendo+Switch",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: ReadTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Read timed out. (read timeout=30)",
+    "Fire Emblem: Three Houses: ReadTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Read timed out. (read timeout=30)"
+   ]
   },
   "AliExpress (check seller)": {
    "searched": 3,
