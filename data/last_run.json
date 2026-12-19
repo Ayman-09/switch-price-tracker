@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T14:44:04Z",
+ "time": "2026-12-19T18:55:14Z",
  "stores": {
   "Amazon.sa": {
    "searched": 3,
@@ -16,11 +16,9 @@
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 2,
-   "found": 2,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   },
   "ZGames": {
    "searched": 3,
