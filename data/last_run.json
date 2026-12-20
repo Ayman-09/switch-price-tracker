@@ -1,48 +1,36 @@
 {
- "time": "2026-12-20T21:47:32Z",
+ "time": "2026-12-20T23:56:22Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 45,
-   "found": 35,
+   "searched": 2,
+   "found": 1,
    "errors": [
-    "Hades II: RuntimeError: Amazon returned no results page",
-    "Divinity: Original Sin 2: RuntimeError: Amazon returned no results page",
-    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE"
    ]
   },
   "Amazon.ae": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
-    "Mario Kart World: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "Hades II: RuntimeError: Amazon returned no results page"
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 1,
-   "found": 1,
-   "errors": [
-    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Ni",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Ninten",
-    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Hades+II+Nintendo+Switch+2&i=videogames",
-    "Metroid Prime 4: Beyond: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Metroid+Prime+4%3A+Beyond+Nintendo+Switch+2&i=videogames"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   },
   "ZGames": {
-   "searched": 48,
-   "found": 20,
+   "searched": 3,
+   "found": 0,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 39,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
