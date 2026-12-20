@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T12:54:58Z",
+ "time": "2026-12-20T18:54:41Z",
  "stores": {
   "Amazon.sa": {
    "searched": 3,
@@ -16,13 +16,9 @@
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 0,
-   "found": 0,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
-    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   },
   "ZGames": {
    "searched": 3,
