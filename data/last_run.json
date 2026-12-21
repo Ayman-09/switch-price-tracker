@@ -1,22 +1,28 @@
 {
- "time": "2026-12-21T16:19:35Z",
+ "time": "2026-12-21T23:17:49Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 3,
-   "found": 2,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
+   ]
   },
   "Amazon.ae": {
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
+   ]
+  },
+  "Amazon.com (US, shipping extra)": {
    "searched": 3,
    "found": 3,
    "errors": []
-  },
-  "Amazon.com (US, shipping extra)": {
-   "searched": 2,
-   "found": 2,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames"
-   ]
   },
   "ZGames": {
    "searched": 3,
