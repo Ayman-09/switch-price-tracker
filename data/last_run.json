@@ -1,30 +1,46 @@
 {
- "time": "2026-12-22T07:06:25Z",
+ "time": "2026-12-22T14:18:14Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 3,
-   "found": 2,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
+    "Mario Kart World: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Hades II: RuntimeError: Amazon returned no results page"
+   ]
   },
   "Amazon.ae": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 47,
+   "found": 45,
+   "errors": [
+    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
+   ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames",
+    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Ni",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Ninten",
+    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Hades+II+Nintendo+Switch+2&i=videogames"
+   ]
   },
   "ZGames": {
-   "searched": 3,
-   "found": 0,
+   "searched": 48,
+   "found": 20,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 47,
+   "found": 39,
+   "errors": [
+    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
+   ]
   }
  }
 }
