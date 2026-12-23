@@ -1,34 +1,35 @@
 {
- "time": "2026-12-23T06:14:51Z",
+ "time": "2026-12-23T11:52:47Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 48,
-   "found": 37,
-   "errors": []
-  },
-  "Amazon.ae": {
-   "searched": 47,
-   "found": 44,
+   "searched": 2,
+   "found": 2,
    "errors": [
-    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE"
    ]
   },
-  "Amazon.com (US, shipping extra)": {
-   "searched": 48,
-   "found": 44,
+  "Amazon.ae": {
+   "searched": 3,
+   "found": 3,
    "errors": []
   },
+  "Amazon.com (US, shipping extra)": {
+   "searched": 1,
+   "found": 1,
+   "errors": [
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
+   ]
+  },
   "ZGames": {
-   "searched": 48,
-   "found": 20,
+   "searched": 3,
+   "found": 0,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 38,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
