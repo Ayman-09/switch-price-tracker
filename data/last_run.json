@@ -1,44 +1,44 @@
 {
- "time": "2026-12-23T14:02:18Z",
+ "time": "2026-12-23T19:21:42Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 2,
-   "found": 2,
-   "errors": [
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend",
-    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Hades+II+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "Metroid Prime 4: Beyond: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Metroid+Prime+4%3A+Beyond+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "Pokemon Pokopia: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Pokemon+Pokopia+Nintendo+Switch+2&i=videogames&language=en_AE"
-   ]
-  },
-  "Amazon.ae": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend",
-    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Hades+II+Nintendo+Switch+2&i=videogames&language=en_AE"
+    "Xenoblade Chronicles 3: RuntimeError: Amazon returned no results page",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
+   ]
+  },
+  "Amazon.ae": {
+   "searched": 2,
+   "found": 2,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE"
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 48,
-   "found": 44,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
+   ]
   },
   "ZGames": {
-   "searched": 48,
-   "found": 20,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: ReadTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Read timed out. (read timeout=30)",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 502 Server Error: Bad Gateway for url: https://zgames.sa/search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintendo+Switch+2",
+    "Fire Emblem: Three Houses: HTTPError: 502 Server Error: Bad Gateway for url: https://zgames.sa/search/ajax/suggest/?q=Fire+Emblem%3A+Three+Houses+Nintendo+Switch"
+   ]
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 39,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
