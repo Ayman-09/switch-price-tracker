@@ -1,7 +1,12 @@
 {
- "time": "2026-12-25T16:00:58Z",
+ "time": "2026-12-25T21:40:16Z",
  "stores": {
   "Amazon.sa": {
+   "searched": 3,
+   "found": 2,
+   "errors": []
+  },
+  "Amazon.ae": {
    "searched": 0,
    "found": 0,
    "errors": [
@@ -9,11 +14,6 @@
     "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
     "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
    ]
-  },
-  "Amazon.ae": {
-   "searched": 3,
-   "found": 2,
-   "errors": []
   },
   "Amazon.com (US, shipping extra)": {
    "searched": 3,
