@@ -1,40 +1,34 @@
 {
- "time": "2026-12-25T14:03:04Z",
+ "time": "2026-12-25T16:00:58Z",
  "stores": {
   "Amazon.sa": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
-    "Mario Kart World: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "Hades II: RuntimeError: Amazon returned no results page"
+    "Xenoblade Chronicles 3: RuntimeError: Amazon returned no results page",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
    ]
   },
   "Amazon.ae": {
-   "searched": 47,
-   "found": 46,
-   "errors": [
-    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 48,
-   "found": 43,
+   "searched": 3,
+   "found": 3,
    "errors": []
   },
   "ZGames": {
-   "searched": 48,
-   "found": 20,
+   "searched": 3,
+   "found": 0,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 39,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
