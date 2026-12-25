@@ -1,37 +1,40 @@
 {
- "time": "2026-12-25T07:04:59Z",
+ "time": "2026-12-25T14:03:04Z",
  "stores": {
   "Amazon.sa": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Xenoblade Chronicles 3: RuntimeError: Amazon returned no results page",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
+    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
+    "Mario Kart World: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Hades II: RuntimeError: Amazon returned no results page"
    ]
   },
   "Amazon.ae": {
-   "searched": 3,
-   "found": 2,
-   "errors": []
-  },
-  "Amazon.com (US, shipping extra)": {
-   "searched": 1,
-   "found": 1,
+   "searched": 47,
+   "found": 46,
    "errors": [
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
-    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
+    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
    ]
   },
+  "Amazon.com (US, shipping extra)": {
+   "searched": 48,
+   "found": 43,
+   "errors": []
+  },
   "ZGames": {
-   "searched": 3,
-   "found": 0,
+   "searched": 48,
+   "found": 20,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 47,
+   "found": 39,
+   "errors": [
+    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
+   ]
   }
  }
 }
