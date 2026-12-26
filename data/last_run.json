@@ -1,41 +1,30 @@
 {
- "time": "2026-12-26T06:07:16Z",
+ "time": "2026-12-26T09:09:06Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 46,
-   "found": 36,
-   "errors": [
-    "Divinity: Original Sin 2: RuntimeError: Amazon returned no results page",
-    "Portal: Companion Collection: RuntimeError: Amazon returned no results page"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.ae": {
-   "searched": 0,
-   "found": 0,
-   "errors": [
-    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
-    "Mario Kart World: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "Hades II: RuntimeError: Amazon returned no results page"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 48,
-   "found": 43,
+   "searched": 3,
+   "found": 3,
    "errors": []
   },
   "ZGames": {
-   "searched": 48,
-   "found": 20,
+   "searched": 3,
+   "found": 0,
    "errors": []
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 40,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
