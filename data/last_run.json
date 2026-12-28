@@ -1,44 +1,53 @@
 {
- "time": "2026-12-28T00:21:15Z",
+ "time": "2026-12-28T06:53:26Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 1,
-   "found": 1,
+   "searched": 46,
+   "found": 35,
    "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_"
+    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
+    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE"
    ]
   },
   "Amazon.ae": {
-   "searched": 1,
-   "found": 1,
+   "searched": 0,
+   "found": 0,
    "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_"
+    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
+    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend",
+    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Hades+II+Nintendo+Switch+2&i=videogames&language=en_AE"
    ]
   },
   "Amazon.com (US, shipping extra)": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Xenoblade Chronicles 3: RuntimeError: Amazon returned no results page",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
-    "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
+    "Donkey Kong Bananza: RuntimeError: Amazon returned no results page",
+    "Mario Kart World: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Hades II: RuntimeError: Amazon returned no results page"
    ]
   },
   "ZGames": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Xenoblade Chronicles 3: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintendo+Switch (Caused by Connec",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintend",
-    "Fire Emblem: Three Houses: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Fire+Emblem%3A+Three+Houses+Nintendo+Switch (Caused b"
+    "Donkey Kong Bananza: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Donkey+Kong+Bananza+Nintendo+Switch+2 (Caused by ConnectTim",
+    "Mario Kart World: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Mario+Kart+World+Nintendo+Switch+2 (Caused by ConnectTimeoutEr",
+    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=The+Legend+",
+    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=The+Legend+of",
+    "Hades II: ConnectTimeout: HTTPSConnectionPool(host='zgames.sa', port=443): Max retries exceeded with url: /search/ajax/suggest/?q=Hades+II+Nintendo+Switch+2 (Caused by ConnectTimeoutError(<HTTPSConnec"
    ]
   },
   "AliExpress (check seller)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 47,
+   "found": 39,
+   "errors": [
+    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
+   ]
   }
  }
 }
