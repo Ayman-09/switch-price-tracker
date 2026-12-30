@@ -1,49 +1,46 @@
 {
- "time": "2026-12-30T06:45:19Z",
+ "time": "2026-12-30T12:21:40Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 44,
-   "found": 33,
+   "searched": 0,
+   "found": 0,
    "errors": [
-    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend"
+    "Xenoblade Chronicles 3: RuntimeError: Amazon returned no results page",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: Amazon returned no results page",
+    "Fire Emblem: Three Houses: RuntimeError: Amazon returned no results page"
    ]
   },
   "Amazon.ae": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Donkey Kong Bananza: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "Mario Kart World: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Mario+Kart+World+Nintendo+Switch+2&i=videogames&language=en_AE",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Tears+of+the+Kingdom+Nin",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Nintend",
-    "Hades II: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Hades+II+Nintendo+Switch+2&i=videogames&language=en_AE"
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
    ]
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 48,
-   "found": 45,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
+    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
+   ]
   },
   "ZGames": {
    "searched": 0,
    "found": 0,
    "errors": [
-    "Donkey Kong Bananza: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Donkey+Kong+Bananza+Nintendo+Switch+2",
-    "Mario Kart World: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Mario+Kart+World+Nintendo+Switch+2",
-    "The Legend of Zelda: Tears of the Kingdom Nintendo Switch 2 Edition: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=The+Legend+of+Zelda%3A+Tears+of+the+Kingdo",
-    "The Legend of Zelda: Breath of the Wild Nintendo Switch 2 Edition: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=The+Legend+of+Zelda%3A+Breath+of+the+Wild+Ni",
-    "Hades II: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Hades+II+Nintendo+Switch+2"
+    "Xenoblade Chronicles 3: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintendo+Switch",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Xenoblade+Chronicles+3+Nintendo+Switch+2",
+    "Fire Emblem: Three Houses: HTTPError: 403 Client Error: Forbidden for url: https://zgames.sa/search/ajax/suggest/?q=Fire+Emblem%3A+Three+Houses+Nintendo+Switch"
    ]
   },
   "AliExpress (check seller)": {
-   "searched": 47,
-   "found": 38,
-   "errors": [
-    "Animal Crossing: New Horizons: RuntimeError: AliExpress returned no results page (maybe a bot check)"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   }
  }
 }
