@@ -1,30 +1,20 @@
 {
- "time": "2026-12-31T09:53:55Z",
+ "time": "2026-12-31T18:16:22Z",
  "stores": {
   "Amazon.sa": {
-   "searched": 2,
-   "found": 1,
-   "errors": [
-    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.sa/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.ae": {
-   "searched": 0,
-   "found": 0,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames&language=en_AE",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames&language=en_",
-    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.ae/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames&language=en_AE"
-   ]
+   "searched": 3,
+   "found": 2,
+   "errors": []
   },
   "Amazon.com (US, shipping extra)": {
-   "searched": 0,
-   "found": 0,
-   "errors": [
-    "Xenoblade Chronicles 3: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&i=videogames",
-    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch+2&i=videogames",
-    "Fire Emblem: Three Houses: HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=Fire+Emblem%3A+Three+Houses+Nintendo+Switch&i=videogames"
-   ]
+   "searched": 3,
+   "found": 3,
+   "errors": []
   },
   "ZGames": {
    "searched": 0,
@@ -36,9 +26,13 @@
    ]
   },
   "AliExpress (check seller)": {
-   "searched": 3,
-   "found": 3,
-   "errors": []
+   "searched": 0,
+   "found": 0,
+   "errors": [
+    "Xenoblade Chronicles 3: RuntimeError: AliExpress returned no results page (maybe a bot check)",
+    "Xenoblade Chronicles 3 Nintendo Switch 2 Edition: RuntimeError: AliExpress returned no results page (maybe a bot check)",
+    "Fire Emblem: Three Houses: RuntimeError: AliExpress returned no results page (maybe a bot check)"
+   ]
   }
  }
 }
